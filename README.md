@@ -74,4 +74,4 @@ Figma, VS Code, Git et GitHub.
 
 ## 👤 Auteur
 
-Leo – CEF
+MATTE Lucas
